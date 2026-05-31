@@ -1,6 +1,6 @@
 # 📈 INVESTO - Smart Stock Analysis
 
-**INVESTO** is an **AI-powered stock analysis dashboard** built using **Python** and **Streamlit**. It enables investors, traders, and financial enthusiasts to explore **real-time stock market data**, perform **technical analysis**, and generate **future stock price forecasts** using machine learning models—all through a clean, interactive, and user-friendly interface.
+**INVESTO** is an **Stock analysis dashboard** built using **Python** and **Streamlit**. It enables investors, traders, and financial enthusiasts to explore **real-time stock market data**, perform **technical analysis**, and generate **future stock price forecasts** using machine learning models—all through a clean, interactive, and user-friendly interface.
 
 Whether you're analyzing market trends or evaluating investment opportunities, INVESTO provides powerful insights to support data-driven decision-making.
 
