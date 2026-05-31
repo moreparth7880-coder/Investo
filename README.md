@@ -10,35 +10,6 @@ Whether you're analyzing market trends or evaluating investment opportunities, I
 
 The platform offers a comprehensive set of tools for stock market analysis and forecasting.
 
----
-
-## 📊 Interactive Stock Charts
-
-### 📌 What does it do?
-
-* Displays real-time stock price movements.
-* Interactive **Candlestick Charts** for detailed market analysis.
-* Volume visualization for trading activity insights.
-* Moving Average overlays to identify trends.
-
-### 📈 Benefits
-
-* Better understanding of market behavior.
-* Easy trend identification.
-* Professional-grade stock visualization.
-
----
-
-## 📉 Technical Analysis Indicators
-
-### 📌 What does it do?
-
-Provides essential technical indicators such as:
-
-* **Relative Strength Index (RSI)**
-* **Bollinger Bands**
-* **Moving Average Signals**
-
 ### 📈 Benefits
 
 * Detect overbought and oversold conditions.
@@ -61,44 +32,7 @@ Provides essential technical indicators such as:
 * Helps users understand potential market movements.
 * Data-driven forecasting approach.
 
----
-
-## 💰 Financial Metrics Dashboard
-
-### 📌 What does it do?
-
-Displays key company financial information, including:
-
-* **Market Capitalization**
-* **P/E Ratio**
-* **Return on Equity (ROE)**
-* **52-Week High & Low**
-* **Dividend Yield**
-* **Revenue & Earnings Information**
-
-### 📈 Benefits
-
-* Quick company evaluation.
-* Fundamental analysis support.
-* Better investment decisions.
-
----
-
-## 🧾 Company Overview
-
-### 📌 What does it do?
-
-* Provides company descriptions and business information.
-* Displays sector and industry details.
-* Integrates stock and company-related insights in one place.
-
-### 📈 Benefits
-
-* Better understanding of company fundamentals.
-* Easy access to essential business information.
-
----
-
+--- 
 ## 🎨 Interactive Data Visualizations
 
 ### 📌 What does it do?
@@ -147,13 +81,9 @@ The primary objectives of **INVESTO** are:
 
 * **yFinance**
 * **Plotly**
-* **Facebook Prophet**
 * **Pandas**
 * **NumPy**
-* **Requests**
 * **Pillow**
-
-
 ---
 
 # 🌟 Key Highlights
@@ -176,7 +106,3 @@ The primary objectives of **INVESTO** are:
 * AI-powered investment recommendations.
 * Cryptocurrency market analysis.
 * User authentication and watchlists.
-
----
-
-## 📊 Analyze Smarter, Invest Better with INVESTO!
